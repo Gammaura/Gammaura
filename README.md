@@ -11,9 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gammaura.codes"><img src="https://img.shields.io/badge/Portfolio-gammaura.codes-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/ardityaadjierosandi"><img src="https://img.shields.io/badge/LinkedIn-Arditya_Adjie_Rosandi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Location-Tangerang,_Banten-334155?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  <b>Full-Stack Developer & IT Project Manager</b><br/>
+  <sub>📍 Tangerang, Banten &nbsp;·&nbsp; 🌐 <a href="https://www.gammaura.codes">gammaura.codes</a> &nbsp;·&nbsp; 🎓 Universitas Esa Unggul</sub>
 </p>
 
 ---

@@ -156,20 +156,6 @@
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <b>KantinKu</b><br/>
-      <sub><i>Lead Full-Stack Engineer</i></sub><br/><br/>
-      Pemesanan kantin multi-gerai & kasir POS dengan antrean digital, QRIS Midtrans, dan stok atomik.<br/><br/>
-      <sub><code>Next.js 16 · TypeScript · Prisma · Supabase · Midtrans</code></sub>
-    </td>
-    <td valign="top" width="50%">
-      <b>Pawsroom</b><br/>
-      <sub><i>Lead Full-Stack Developer</i></sub><br/><br/>
-      Sistem klinik hewan, grooming, dan pet hotel dengan booking dokter real-time dan rekam medis SOAP.<br/><br/>
-      <sub><code>Laravel 13 · React 19 · Tailwind CSS 4 · Sanctum</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
       <a href="https://felmora.vercel.app"><b>Felmora</b></a><br/>
       <sub><i>Developer</i></sub><br/><br/>
       Mesin otomasi pengisian Google Form dengan distribusi data, simulasi dataset, dan impor Excel.<br/><br/>

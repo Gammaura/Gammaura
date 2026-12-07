@@ -21,11 +21,11 @@
 
 **Full-Stack Developer & IT Project Manager** dengan spesialisasi dalam rekayasa sistem backend performa tinggi, sistem Multi-Agent AI, dan pengembangan aplikasi skala produksi modern. Berpengalaman memimpin tim dan mengeksekusi proyek dari konsep hingga deployment.
 
-- 🧱 **Full-Stack Development** — membangun sistem web & mobile end-to-end dengan performa tinggi, transaksi real-time, dan arsitektur yang rapi.
-- 🤖 **AI & Systems Engineering** — merancang arsitektur Multi-Agent System, integrasi NLP IndoBERT, dan otomasi alur kerja untuk kebutuhan nyata.
-- 📋 **IT Project Management** — memimpin tim engineering, menyusun roadmap produk, dan memastikan timeline serta deliverable tercapai.
-- 🎓 **S1 Teknik Informatika**, Universitas Esa Unggul (2023 – sekarang)
-- 🏛️ Ketua Umum **CodeHub Universitas Esa Unggul** · Branch Head **BEM Fakultas Ilmu Komputer UEU**
+- **Full-Stack Development** - membangun sistem web & mobile end-to-end dengan performa tinggi, transaksi real-time, dan arsitektur yang rapi.
+- **AI & Systems Engineering** - merancang arsitektur Multi-Agent System, integrasi NLP IndoBERT, dan otomasi alur kerja untuk kebutuhan nyata.
+- **IT Project Management** - memimpin tim engineering, menyusun roadmap produk, dan memastikan timeline serta deliverable tercapai.
+- **S1 Teknik Informatika**, Universitas Esa Unggul (2023 - sekarang)
+- Ketua Umum **CodeHub Universitas Esa Unggul** · Branch Head **BEM Fakultas Ilmu Komputer UEU**
 
 ---
 

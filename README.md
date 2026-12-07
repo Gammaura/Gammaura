@@ -25,7 +25,7 @@
 - **AI & Systems Engineering** - merancang arsitektur Multi-Agent System, integrasi NLP IndoBERT, dan otomasi alur kerja untuk kebutuhan nyata.
 - **IT Project Management** - memimpin tim engineering, menyusun roadmap produk, dan memastikan timeline serta deliverable tercapai.
 - **S1 Teknik Informatika**, Universitas Esa Unggul (2023 - sekarang)
-- Ketua Umum **CodeHub Universitas Esa Unggul** (2025) · Branch Head **BEM Fakultas Ilmu Komputer UEU**
+- Ketua Umum **CodeHub Universitas Esa Unggul** (2025) · Branch Head **BEM Fakultas Ilmu Komputer UEU** (2025)
 
 ---
 

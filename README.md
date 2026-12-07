@@ -12,7 +12,7 @@
 
 <p align="center">
   <b>Full-Stack Developer & IT Project Manager</b><br/>
-  <sub>📍 Tangerang, Banten &nbsp;·&nbsp; 🌐 <a href="https://www.gammaura.codes">gammaura.codes</a> &nbsp;·&nbsp; 🎓 Universitas Esa Unggul</sub>
+  📍 Tangerang, Banten &nbsp;·&nbsp; 🌐 <a href="https://www.gammaura.codes">gammaura.codes</a> &nbsp;·&nbsp; 🎓 Universitas Esa Unggul
 </p>
 
 ---
